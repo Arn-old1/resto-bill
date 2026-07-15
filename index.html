@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="app.css" />
+    <title>Restaurant Billing System</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">🍽️</div>
+      <div>
+        <h1>Resto Bill</h1>
+        <span>Point of Sale System</span>
+      </div>
+    </header>
+    <div class="layout">
+      <div class="card">
+        <p class="card-title">New Order</p>
+        <label>Customer Name</label>
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Enter customer name"
+        />
+        <label>Menu Items</label>
+        <select id="item">
+          <option value="burger">🍔 Burger - UGX 25,000</option>
+          <option value="pizza">🍕 Pizza - UGX 35,000</option>
+          <option value="pasta">🍝 Pasta - UGX 20,000</option>
+          <option value="juice">🧃 Juice - UGX 8,000</option>
+          <option value="soda">🥤 Soda - UGX 5,000</option>
+          <option value="water">💧 Water - UGX 3,000</option>
+          <option value="cake">🎂 Cake - UGX 18,000</option>
+          <option value="icecream">🍦 Ice Cream - UGX - 12,000</option>
+        </select>
+        <label>Quantity</label>
+        <input
+          type="number"
+          id="quantity"
+          placeholder="Enter quantity "
+          min="1"
+        />
+        <div class="btn-row">
+          <button id="addBtn">Add Item</button>
+          <button id="clearBtn">Clear</button>
+        </div>
+      </div>
+      <div class="card">
+        <p class="card-title">Order Summary</p>
+
+        <div id="orderList">
+          <p class="empty-state">No items added yet</p>
+        </div>
+        <div class="totals">
+          <div class="total-box">
+            <div class="label">Subtotal</div>
+            <div class="value" id="subtotalDisplay">UGX 0</div>
+          </div>
+          <div class="total-box">
+            <div class="label">Tax (18%)</div>
+            <div class="value" id="taxDisplay">UGX 0</div>
+          </div>
+          <div class="total-box">
+            <div class="label">Discount</div>
+            <div class="value" id="discountDisplay">UGX 0</div>
+          </div>
+          <div class="total-box">
+            <div class="label">Total</div>
+            <div class="value" id="totalDisplay">UGX 0</div>
+          </div>
+        </div>
+        <button id="generateBtn" style="width: 100%">🧾 Generate Bill</button>
+        <div id="billSummary" style="margin-top: 20px"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
